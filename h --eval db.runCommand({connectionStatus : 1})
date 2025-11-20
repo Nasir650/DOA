@@ -1,0 +1,12 @@
+[0;1;32m●[0m mongod.service - MongoDB Database Server
+     Loaded: loaded (/lib/systemd/system/mongod.service; enabled; vendor preset: enabled)
+     Active: [0;1;32mactive (running)[0m since Tue 2025-11-18 17:30:42 UTC; 1h 46min ago
+       Docs: https://docs.mongodb.org/manual
+   Main PID: 44891 (mongod)
+     Memory: 76.9M
+        CPU: 36.638s
+     CGroup: /system.slice/mongod.service
+             └─44891 /usr/bin/mongod --config /etc/mongod.conf
+
+Nov 18 17:30:42 srv1121773 systemd[1]: Started MongoDB Database Server.
+Nov 18 17:30:42 srv1121773 mongod[44891]: {"t":{"$date":"2025-11-18T17:30:42.559Z"},"s":"I",  "c":"CONTROL",  "id":7484500, "ctx":"main","msg":"Environment variable MONGODB_CONFIG_OVERRIDE_NOFORK == 1, overriding \"processManagement.fork\" to false"}
